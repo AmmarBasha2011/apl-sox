@@ -1,0 +1,20 @@
+{
+  "name": "sox",
+  "package": "sox",
+  "version": "1.0.0",
+  "title": "مكتبة sox — مكتبة sox للغة APL للغة APL",
+  "description": "مكتبة sox للغة APL. كلمات عربية للغة APL تلف حزمة sox.",
+  "entry": "sox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sox"
+}
